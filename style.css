@@ -1,0 +1,6 @@
+body{margin:0;overflow:hidden;font-family:Arial,sans-serif;color:#fff}
+#hud{position:fixed;top:12px;left:12px;background:#000a;padding:12px 16px;border-radius:8px;line-height:1.7}
+#help{position:fixed;bottom:10px;width:100%;text-align:center;font-size:13px;text-shadow:0 1px 3px #000}
+#screen{position:fixed;inset:0;background:#0b1026cc;display:flex;flex-direction:column;align-items:center;justify-content:center}
+#screen.hide{display:none}
+button{padding:12px 36px;font-size:18px;border:0;border-radius:8px;background:#ffb020;cursor:pointer}
